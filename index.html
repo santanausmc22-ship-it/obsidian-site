@@ -95,6 +95,13 @@ nav a:hover{color:var(--ember-hot)}
 .track:last-child{border-right:0}
 .track b{display:block;color:var(--ember-hot);margin-bottom:8px;font-weight:500}
 
+.platforms{margin-top:48px}
+.platform-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:16px}
+.platform-grid a{display:flex;align-items:center;justify-content:center;min-height:50px;padding:8px;border:1px solid rgba(217,105,31,.45);color:var(--bone);font-family:'IBM Plex Mono',monospace;font-size:12.5px;text-align:center;text-decoration:none}
+.platform-grid a:hover{border-color:var(--ember-hot);color:var(--ember-hot)}
+.platform-all{display:inline-block;margin-top:10px;padding:12px 0;color:var(--ember-hot);font-family:'IBM Plex Mono',monospace;font-size:12.5px;text-decoration:none}
+@media(max-width:700px){.platform-grid{grid-template-columns:1fr 1fr}}
+
 /* ---------- craft / artists ---------- */
 .craft{padding:88px 0}
 .section-head{display:flex;justify-content:space-between;gap:40px;align-items:end;margin-bottom:40px}
@@ -217,6 +224,18 @@ footer{padding:34px 0 42px;color:#5d574e}
 <a class="btn solid" href="https://music.apple.com/us/album/forged-in-fire/6851805596" target="_blank" rel="noopener">Listen on Apple Music →</a>
 </div>
 </div>
+<div class="wrap platforms"><div class="eyebrow">Also Streaming On</div>
+<div class="platform-grid">
+<a href="https://open.spotify.com/album/1slvwN2GoPuzNyDBeXbr1z" target="_blank" rel="noopener">Spotify</a>
+<a href="https://music.youtube.com/playlist?list=OLAK5uy_mCjsZGX8yFbjPzpXbkSL3LCR7pGhCoD-c" target="_blank" rel="noopener">YouTube Music</a>
+<a href="https://music.amazon.com/albums/B0HXMVKFKQ" target="_blank" rel="noopener">Amazon Music</a>
+<a href="https://www.pandora.com/artist/antonio-santana/forged-in-fire/ALwndPrglxqkZ62" target="_blank" rel="noopener">Pandora</a>
+<a href="https://www.iheart.com/artist/477203/albums/457706714/" target="_blank" rel="noopener">iHeartRadio</a>
+<a href="https://tidal.com/album/590429478" target="_blank" rel="noopener">TIDAL</a>
+<a href="https://audiomack.com/antonio-santana-15/album/forged-in-fire" target="_blank" rel="noopener">Audiomack</a>
+<a href="https://www.youtube.com/playlist?list=OLAK5uy_mCjsZGX8yFbjPzpXbkSL3LCR7pGhCoD-c" target="_blank" rel="noopener">YouTube</a>
+</div>
+<a class="platform-all" href="https://release.landr.com/059442688154" target="_blank" rel="noopener">See every platform →</a></div>
 <div class="wrap" style="margin-top:48px"><iframe title="Forged in Fire on Apple Music" src="https://embed.music.apple.com/us/album/forged-in-fire/6851805596?theme=dark" height="450" allow="autoplay *; encrypted-media *; fullscreen *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" loading="lazy" style="display:block;width:100%;border:0;border-radius:10px;overflow:hidden;background:transparent"></iframe></div>
 </section>
 
